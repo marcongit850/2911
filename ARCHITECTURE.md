@@ -2,7 +2,7 @@
 
 ## What it does
 
-The company site for 2911 Studio: one page with the work, current projects, a look back, the team, and a contact form. Contact buttons open the form. The page does not show an email address.
+The company site for 2911 Studio: one page with the work, a look back, and a contact form. Contact buttons open the form. The page does not show an email address.
 
 ## Domains and Worker
 
@@ -14,7 +14,7 @@ The company site for 2911 Studio: one page with the work, current projects, a lo
 
 ## Data and images
 
-- Pages, fonts, project logos, and team photos are static files in this repo. The team list is `data/team.json` (photos in `photos/`), rendered by `team.js`.
+- Pages, fonts, and images are static files in this repo.
 - Bindings: `ASSETS` (static assets, directory `.`). No D1, R2, KV, or service bindings.
 - External service: Resend, used only by `POST /api/contact`.
 

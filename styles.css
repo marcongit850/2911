@@ -65,7 +65,6 @@
 :root {
   --ink: #142033;
   --body: #3d4e5a;
-  --muted: #5c6d78;
   --paper: #ffffff;
   --paper-2: #f4f6f3;
   --line: #e3e8e4;
@@ -152,18 +151,6 @@ textarea {
   color: var(--ink);
 }
 
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
 .skip {
   position: absolute;
   left: 1rem;
@@ -205,10 +192,7 @@ textarea {
 .section-title,
 .what h2,
 .approach h2,
-.featured h2,
-.projects h2,
 .about h2,
-.team h2,
 .cta h2,
 .missing h1 {
   font-size: clamp(2.55rem, 4.6vw, 4.05rem);
@@ -482,26 +466,19 @@ textarea {
 }
 
 .what,
-.featured,
-.projects,
-.about,
-.team {
+.about {
   padding: 5.2rem 0;
 }
 
-.what,
-.projects,
-.team {
+.what {
   background: var(--paper);
 }
 
-.featured,
 .about {
   background: var(--paper-2);
 }
 
 .what-grid,
-.featured-grid,
 .cta-grid {
   display: grid;
   grid-template-columns: minmax(16rem, 0.9fr) minmax(0, 1.15fr);
@@ -510,7 +487,6 @@ textarea {
 }
 
 .what-copy,
-.featured-copy,
 .approach-copy,
 .cta-copy,
 .look-back {
@@ -520,7 +496,6 @@ textarea {
 }
 
 .what-copy p,
-.featured-copy p,
 .approach-copy > p,
 .cta-copy p,
 .look-back p {
@@ -675,221 +650,8 @@ textarea {
   text-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
 }
 
-.featured-grid {
-  align-items: center;
-}
-
-.stage {
-  position: relative;
-  width: min(100%, 40rem);
-  height: 29rem;
-  margin-left: auto;
-}
-
-.device-laptop {
-  position: absolute;
-  left: 8%;
-  top: 0;
-  width: 76%;
-  z-index: 1;
-  filter: drop-shadow(0 18px 28px rgba(16, 28, 40, 0.16));
-}
-
-.device-laptop .device-screen {
-  overflow: hidden;
-  aspect-ratio: 1366 / 820;
-  border: 0.55rem solid #d7dee4;
-  border-bottom: none;
-  border-radius: 0.95rem 0.95rem 0 0;
-  background: #101418;
-}
-
-.laptop-base {
-  height: 0.75rem;
-  border-radius: 0 0 0.6rem 0.6rem;
-  background: linear-gradient(#f2f5f7, #c5ced6);
-  position: relative;
-}
-
-.laptop-base::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: 0;
-  width: 22%;
-  height: 0.38rem;
-  transform: translateX(-50%);
-  border-radius: 0 0 0.35rem 0.35rem;
-  background: #b7c2cb;
-}
-
-.device-screen img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  object-fit: cover;
-  object-position: top center;
-}
-
-.device-phone,
-.device-tablet {
-  position: absolute;
-  z-index: 2;
-}
-
-.device-phone {
-  left: 0;
-  bottom: 0;
-  width: 27%;
-  padding: 0.42rem;
-  border-radius: 1.25rem;
-  background: #14171a;
-  box-shadow: 0 18px 36px rgba(10, 20, 30, 0.28);
-}
-
-.device-phone .device-screen {
-  overflow: hidden;
-  aspect-ratio: 780 / 1688;
-  border-radius: 0.95rem;
-  background: #fff;
-}
-
-.device-tablet {
-  right: 0;
-  bottom: 1.1rem;
-  width: 31%;
-  padding: 0.45rem;
-  border-radius: 1rem;
-  background: #1b1e22;
-  box-shadow: 0 16px 34px rgba(10, 20, 30, 0.24);
-}
-
-.device-tablet .device-screen {
-  overflow: hidden;
-  aspect-ratio: 820 / 1100;
-  border-radius: 0.55rem;
-  background: #fff;
-}
-
-.section-intro {
-  margin-bottom: 2rem;
-}
-
-.project-list,
-.team-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.project-list {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.6rem 1.15rem;
-}
-
-.project-list a,
-.project-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-  height: 100%;
-  text-decoration: none;
-}
-
-.logo-plate {
-  display: grid;
-  place-items: center;
-  min-height: 7.2rem;
-  padding: 0.2rem;
-  background: transparent;
-}
-
-.project-logo {
-  display: block;
-  width: auto;
-  max-width: 100%;
-  max-height: 5.4rem;
-  object-fit: contain;
-  background: transparent;
-}
-
-.project-name {
-  color: var(--ink);
-  font-family: var(--sans);
-  font-size: 1.05rem;
-  font-weight: 700;
-  line-height: 1.3;
-}
-
-.project-list a:hover .project-name,
-.project-list a:focus-visible .project-name {
-  color: var(--teal-deep);
-}
-
 .look-back {
   max-width: 46rem;
-}
-
-.team-list {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.1rem;
-}
-
-.person {
-  display: grid;
-  grid-template-columns: 6.4rem minmax(0, 1fr);
-  gap: 0.35rem 0.85rem;
-  align-items: start;
-  padding: 1rem;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: #fff;
-  box-shadow: var(--shadow);
-}
-
-.person img {
-  display: block;
-  width: 6.4rem;
-  height: 6.4rem;
-  border-radius: 14px;
-  object-fit: cover;
-  object-position: center 18%;
-  background: #e7eeea;
-}
-
-.person-copy {
-  display: grid;
-  gap: 0.25rem;
-  padding-top: 0.15rem;
-}
-
-.person-copy h3 {
-  font-family: var(--sans);
-  font-size: 1.3rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1.2;
-}
-
-.role {
-  color: var(--teal-deep);
-  font-family: var(--sans);
-  font-size: 1.05rem;
-  font-weight: 700;
-}
-
-.person-copy p:last-child {
-  color: var(--body);
-  font-size: 1.08rem;
-  line-height: 1.5;
-}
-
-.team-note {
-  color: var(--muted);
-  font-size: 1.15rem;
 }
 
 .cta {
@@ -1122,15 +884,8 @@ dialog::backdrop {
   }
 }
 
-@media (max-width: 1100px) {
-  .project-list {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
 @media (max-width: 980px) {
   .what-grid,
-  .featured-grid,
   .cta-grid,
   .approach-grid {
     grid-template-columns: 1fr;
@@ -1139,11 +894,6 @@ dialog::backdrop {
   .script {
     justify-self: start;
     text-align: left;
-  }
-
-  .stage {
-    height: 26rem;
-    margin-inline: auto;
   }
 
   .nav-toggle {
@@ -1214,10 +964,7 @@ dialog::backdrop {
   }
 
   .what,
-  .featured,
-  .projects,
   .about,
-  .team,
   .cta {
     padding: 3.6rem 0;
   }
@@ -1227,14 +974,8 @@ dialog::backdrop {
     border-radius: 50% / 1.2rem;
   }
 
-  .service-grid,
-  .team-list,
-  .project-list {
+  .service-grid {
     grid-template-columns: 1fr;
-  }
-
-  .project-list {
-    grid-template-columns: 1fr 1fr;
   }
 
   .hero h1 {
@@ -1250,13 +991,8 @@ dialog::backdrop {
     margin-inline: 0.65rem;
   }
 
-  .stage {
-    height: 23rem;
-  }
-
   .actions .btn,
   .what-copy .btn,
-  .featured-copy .btn,
   .cta-copy .btn,
   .missing .btn,
   .contact-form .btn,
@@ -1267,21 +1003,5 @@ dialog::backdrop {
   .steps {
     flex-direction: column;
     align-items: flex-start;
-  }
-}
-
-@media (max-width: 520px) {
-  .team-list,
-  .project-list {
-    grid-template-columns: 1fr;
-  }
-
-  .person {
-    grid-template-columns: 5.2rem minmax(0, 1fr);
-  }
-
-  .person img {
-    width: 5.2rem;
-    height: 5.2rem;
   }
 }

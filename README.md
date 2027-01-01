@@ -1,28 +1,10 @@
 # 2911 Studio
 
-Static company site for 2911 Studio. The homepage opens with the beach house hero, then what we do, our approach, featured work, current projects, a look back, the team, a closing band, and the footer. Contact buttons open the form.
+Static company site for 2911 Studio. The homepage opens with the beach house hero, then what we do, our approach, a look back, a closing band, and the footer. Contact buttons open the form.
 
-2911 Studio creates software, digital platforms, and media brands. The homepage eyebrow reads Ideas, Software, Digital Brands. The page keeps the current projects and the team list. There is no film link. The earlier hero film opens on the previous company name.
+2911 Studio creates software, digital platforms, and media brands. The homepage eyebrow reads Ideas, Software, Digital Brands. There is no film link. The earlier hero film opens on the previous company name.
 
 The public site name is [2911studio.com](https://2911studio.com/). Titles, canonical URLs, and meta tags use that name. This repo does not attach the domain or change DNS. `wrangler.jsonc` has no custom domain and no route.
-
-Current projects, linked exactly and set to open in a new tab:
-
-- Eating on 30A: https://eatingon30a.com/
-- Eating in Destin: https://eatingindestin.com/
-- Walton Dune Lakes: https://waltondunelakes.com/
-- Where is Your Beach: https://whereisyourbeach.com/
-- Friends of Scenic 30A: https://friendsofscenic30a.org/
-- South Walton Connect: https://southwaltonconnect.com/
-- Walton Power Lines: https://waltonpowerlines.com/
-
-Three more cards are early-stage work under NDA. They use the confidential project mark and do not link out.
-
-## Team
-
-The team lives in one file, `data/team.json`. Each person has `name`, `title`, `bio`, and `photo`. The home page reads that list and builds the cards. The names are not copied into the page HTML.
-
-To add, remove, or replace someone, edit `data/team.json` and put the photo in `photos/`. List order is the order on the page.
 
 ## Preview locally
 
@@ -46,7 +28,7 @@ npx wrangler deploy
 
 Cloudflare assigns the workers.dev hostname. That hostname is the preview. Leave the custom domain empty until the preview is approved.
 
-`npm test` checks the page before you deploy: the project links, the team file, the contact route, and the copy rules.
+`npm test` checks the page before you deploy: the contact route and the copy rules.
 
 ## Contact
 
